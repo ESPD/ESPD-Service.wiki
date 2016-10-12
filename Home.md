@@ -2,8 +2,8 @@
 
 If you want to become a participant, please write an eMail to grow-espd - ec.europa.eu.
 
-*,Schmidt, Marc Christopher: marc-christopher.schmidt - ext.ec.europa.eu, BE, European Commission
-*,El Makhfi, Majda:  GROW-ESPD - ec.europa.eu, Be, European Commission
+*,+Schmidt, Marc Christopher: marc-christopher.schmidt - ext.ec.europa.eu, BE, European Commission
+*,+El Makhfi, Majda:  GROW-ESPD - ec.europa.eu, Be, European Commission
 Laranjo, Orlando: GROW-ESPD - ec.europa.eu, Be, European Commission
 Leenaarts, Wim: wim.leenaarts - PIANOo.nl, NL, Pianoo
 Van de Kletersteeg, Peter: peter.vande.kletersteeg - sogeti.com, NL, Sogeti
